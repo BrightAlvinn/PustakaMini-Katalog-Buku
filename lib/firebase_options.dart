@@ -3,10 +3,6 @@ import 'package:flutter/foundation.dart'
     show defaultTargetPlatform, kIsWeb, TargetPlatform;
 
 /// Konfigurasi Firebase untuk PustakaMini.
-///
-/// Jalankan `flutterfire configure` untuk menimpa file ini secara otomatis
-/// dengan kredensial proyek Firebase kelompok Anda, atau letakkan file
-/// `google-services.json` di folder `android/app/`.
 class DefaultFirebaseOptions {
   static const String _placeholder = 'YOUR_FIREBASE_API_KEY';
 
@@ -29,28 +25,29 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: _placeholder,
-    appId: 'YOUR_WEB_APP_ID',
-    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_FIREBASE_PROJECT_ID',
-    authDomain: 'YOUR_FIREBASE_PROJECT_ID.firebaseapp.com',
-    storageBucket: 'YOUR_FIREBASE_PROJECT_ID.appspot.com',
+    apiKey: "AIzaSyCG51UTVmhjVpLQ-c6M-PiUIc0kL81aRMI",
+    authDomain: "pustakamini-katalog.firebaseapp.com",
+    projectId: "pustakamini-katalog",
+    storageBucket: "pustakamini-katalog.firebasestorage.app",
+    messagingSenderId: "542691305263",
+    appId: "1:542691305263:web:d75219a474a9c68e7f23da",
+    measurementId: "G-ET5MG684Z4"
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: _placeholder,
-    appId: 'YOUR_ANDROID_APP_ID',
-    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_FIREBASE_PROJECT_ID',
-    storageBucket: 'YOUR_FIREBASE_PROJECT_ID.appspot.com',
+    apiKey: 'AIzaSyBUFO38oGDZIVT00G5eXTjBpe_LqMbMO5o',
+    appId: '1:542691305263:android:e0368551dfad2caa7f23da',
+    messagingSenderId: '542691305263',
+    projectId: 'pustakamini-katalog',
+    storageBucket: 'pustakamini-katalog.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: _placeholder,
-    appId: 'YOUR_IOS_APP_ID',
-    messagingSenderId: 'YOUR_MESSAGING_SENDER_ID',
-    projectId: 'YOUR_FIREBASE_PROJECT_ID',
-    storageBucket: 'YOUR_FIREBASE_PROJECT_ID.appspot.com',
+    apiKey: 'AIzaSyDB5lkKtsxq7D0VxgQGKtVen40lBGqGW_c',
+    appId: '1:542691305263:ios:343c7b6c48ac83187f23da',
+    messagingSenderId: '542691305263',
+    projectId: 'pustakamini-katalog',
+    storageBucket: 'pustakamini-katalog.firebasestorage.app',
     iosBundleId: 'com.example.pustakaMini',
   );
 }

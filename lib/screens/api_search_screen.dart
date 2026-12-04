@@ -36,11 +36,9 @@ class _ApiSearchScreenState extends State<ApiSearchScreen> {
     'Bumi Manusia',
   ];
 
-  @override
+@override
   void initState() {
     super.initState();
-    // Jalankan pencarian contoh awal agar halaman langsung memperlihatkan data REST API.
-    _triggerSearch('Flutter programming');
   }
 
   @override
