@@ -74,10 +74,10 @@ flutter run
 
 ## Akun Uji
 
-- **Mode Demo Lokal (tanpa konfigurasi Firebase):** Ketuk tombol **"Coba Mode Demo Lokal (SQLite)"** di halaman Login (`demo@pustakamini.local`).
-- **Akun Firebase Auth (setelah Firebase dihubungkan):**
-  - Email: `*(isi email akun uji yang dibuat di Firebase)*`
-  - Kata Sandi: `*(isi kata sandi uji, minimal 6 karakter)*`
+- **Akun Firebase Auth (Cloud Sync Aktif):**
+  - Email: `demo@pustakamini.app`
+  - Kata Sandi: `pustaka123`
+- **Mode Demo Lokal (tanpa login Firebase):** Ketuk tombol **"Coba Mode Demo Lokal (SQLite)"** di halaman Login (`demo@pustakamini.local`).
 
 ---
 
