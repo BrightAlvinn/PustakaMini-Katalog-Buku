@@ -9,9 +9,9 @@ Proyek Akhir Mata Kuliah **Pengembangan Aplikasi Mobile (TIN6145)**.
 
 | No | Nama Lengkap | NIM | Peran / Pembagian Tugas |
 |----|--------------|-----|-------------------------|
-| 1 | Bright Alvindra Pradipta | 24051130080 | UI/Layout, Navigasi, & Widget |
-| 2 | Muhammad Rifqi Destama | 24051130067 | State Management & Penyimpanan Lokal (SQLite/Prefs) |
-| 3 | Raushanfikri Abdillah | 24051130070 | Firebase Auth, Cloud Firestore, & REST API |
+| 1 | Muhammad Rifqi Destama | 24051130067 | State Management & Penyimpanan Lokal (SQLite/Prefs) |
+| 2 | Raushanfikri Abdillah | 24051130070 | Firebase Auth, Cloud Firestore, & REST API |
+| 3 | Bright Alvindra Pradipta | 24051130080 | UI/Layout, Navigasi, & Widget |
 
 ---
 
