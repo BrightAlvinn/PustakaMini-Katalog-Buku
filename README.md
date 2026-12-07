@@ -7,13 +7,11 @@ Proyek Akhir Mata Kuliah **Pengembangan Aplikasi Mobile (TIN6145)**.
 
 ## Anggota Kelompok
 
-> Silakan isi nama dan NIM anggota kelompok Anda sebelum pengumpulan ZIP & PPT:
-
 | No | Nama Lengkap | NIM | Peran / Pembagian Tugas |
 |----|--------------|-----|-------------------------|
-| 1 | *(Isi Nama Anggota 1)* | *(NIM)* | UI/Layout, Navigasi, & Widget |
-| 2 | *(Isi Nama Anggota 2)* | *(NIM)* | State Management & Penyimpanan Lokal (SQLite/Prefs) |
-| 3 | *(Isi Nama Anggota 3)* | *(NIM)* | Firebase Auth, Cloud Firestore, & REST API |
+| 1 | Bright Alvindra Pradipta | 24051130080 | UI/Layout, Navigasi, & Widget |
+| 2 | Muhammad Rifqi Destama | 24051130067 | State Management & Penyimpanan Lokal (SQLite/Prefs) |
+| 3 | Raushanfikri Abdillah | 24051130070 | Firebase Auth, Cloud Firestore, & REST API |
 
 ---
 
