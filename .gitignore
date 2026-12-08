@@ -68,3 +68,8 @@ key.properties
 *.zip
 *.apk
 *.aab
+
+# Folder pengumpulan lokal (PPT, ZIP, Script Word - jangan di-push ke GitHub)
+pengumpulan_kelompok7/
+*.pptx
+*.docx
