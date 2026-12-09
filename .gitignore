@@ -64,6 +64,11 @@ key.properties
 *.jks
 *.keystore
 
+# Konfigurasi klien Firebase (diabaikan di GitHub agar tidak memicu Secret Scanning Alert)
+lib/firebase_options.dart
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
 # Berkas arsip & hasil build rilis
 *.zip
 *.apk
@@ -73,3 +78,4 @@ key.properties
 pengumpulan_kelompok7/
 *.pptx
 *.docx
+
